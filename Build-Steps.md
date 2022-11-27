@@ -8,9 +8,15 @@ You might be able to build with other versions and platforms, but this is my bui
 
 # Setting up the project
 Clone this repo: git clone --recurse-submodules https://github.com/AIRLegend/aitrack
+
 Cd into the directory: cd aitracker.
+
 Download and unpack dependencies: cmake .
+
 Open Camera.sln with Visual Studio (or build it with msbuild Camera.sln).
+
 Copy the models/ dir to the same location as Client.exe.
+
 Copy the necessary .dlls to the executable directory (libusb.dll, onnxruntime.dll, opencv_world430.dll). And then you can run windeployqt <.exe path> to let Qt auto-copy the remaining .dlls.
+
 You should be good to go!
