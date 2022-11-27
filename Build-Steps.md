@@ -3,7 +3,8 @@
 You might be able to build with other versions and platforms, but this is my build environment.
 
 * Visual Studio 2022 (at least). Or MSBuild tools for C++.
-* Qt framework: AITrack has been developed using version 5.9.9 and also tested with the most recent version at the moment (5.15), so it should work with the latest one.
+* Qt framework: AITrack has been developed using version 5.9.9 and also tested with the most recent version at the moment (5.15), so it should work with the latest one. ([might also want the qt-vsaddin<>.vsix](https://download.qt.io/development_releases/vsaddin/2.8.0/))
+
 * cmake: For setting up the project/dependencies.
 
 ### These dependencies within cmake are
@@ -18,6 +19,8 @@ You might be able to build with other versions and platforms, but this is my bui
 1. Cd into the directory: cd aitrack.
 
 1. Download and unpack dependencies: cmake .
+
+1. 
 
 1. Open Camera.sln with Visual Studio (or build it with msbuild Camera.sln).
 
